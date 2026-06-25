@@ -1,13 +1,20 @@
-## 📱 Screenshots
+🕯️ Auraluna - Aromatherapy Candle E-Commerce
 
-### Home Screen
+[ React Native ] [ Expo ] [ JavaScript ] [ Mobile App ]
 
-![Home](screenshots/home.png)
+✨ Modern UI
+🛒 Shopping Cart
+💳 Checkout
+📦 Order Tracking
 
-### Login Screen
+📱 Screenshot
+┌──────────┬──────────┐
+│ Home     │ Detail   │
+├──────────┼──────────┤
+│ Cart     │ Profile  │
+└──────────┴──────────┘
 
-![Login](screenshots/login.png)
-
-### Cart Screen
-
-![Cart](screenshots/cart.png)
+🛠 Tech Stack
+📂 Folder Structure
+🚀 Installation
+👩‍💻 Developer
